@@ -8,16 +8,16 @@
     "minimumRevenue": 10000,
     "maximumRevenue": 100000
   },
-  "updatedAt": "2026-11-30T08:04:08.994917+00:00",
+  "updatedAt": "2026-11-30T21:20:05.044560+00:00",
   "source": "Fathom pageview/hourly aggregates + Stripe succeeded PaymentIntents",
   "leafNodes": [],
   "metrics": {
     "totals": {
-      "traffic": 64,
+      "traffic": 67,
       "ctaClicks": 0,
       "bookings": 0,
-      "paidConversions": 4,
-      "revenue": 192
+      "paidConversions": 5,
+      "revenue": 234
     },
     "variants": {
       "essay": {
@@ -35,7 +35,7 @@
         "revenue": 0
       },
       "sales": {
-        "traffic": 50,
+        "traffic": 52,
         "ctaClicks": 0,
         "bookings": 0,
         "paidConversions": 1,
@@ -60,10 +60,11 @@
       "exact": 0,
       "fuzzy": 1,
       "ambiguous": 0,
-      "unattributed": 3
+      "unattributed": 4
     },
     "unallocated": {
-      "hack.leoasaservice.com": 1
+      "hack.leoasaservice.com": 1,
+      "leoasaservice.pages.dev": 1
     }
   }
 }
