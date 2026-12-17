@@ -8,12 +8,12 @@
     "minimumRevenue": 10000,
     "maximumRevenue": 100000
   },
-  "updatedAt": "2026-12-17T10:13:28.772228+00:00",
+  "updatedAt": "2026-12-17T16:31:56.085000+00:00",
   "source": "Fathom pageview/hourly aggregates + Stripe succeeded PaymentIntents",
   "leafNodes": [],
   "metrics": {
     "totals": {
-      "traffic": 94,
+      "traffic": 96,
       "ctaClicks": 0,
       "bookings": 0,
       "paidConversions": 5,
@@ -35,7 +35,7 @@
         "revenue": 0
       },
       "sales": {
-        "traffic": 60,
+        "traffic": 62,
         "ctaClicks": 0,
         "bookings": 0,
         "paidConversions": 1,
