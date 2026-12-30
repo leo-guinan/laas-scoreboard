@@ -8,7 +8,7 @@
     "minimumRevenue": 10000,
     "maximumRevenue": 100000
   },
-  "updatedAt": "2026-12-30T07:15:34.896244+00:00",
+  "updatedAt": "2026-12-30T15:10:08.614728+00:00",
   "source": "Fathom pageview/hourly aggregates + Stripe succeeded PaymentIntents",
   "leafNodes": [],
   "metrics": {
@@ -16,8 +16,8 @@
       "traffic": 99,
       "ctaClicks": 0,
       "bookings": 0,
-      "paidConversions": 11,
-      "revenue": 234
+      "paidConversions": 12,
+      "revenue": 276
     },
     "variants": {
       "essay": {
@@ -60,7 +60,7 @@
       "exact": 0,
       "fuzzy": 1,
       "ambiguous": 0,
-      "unattributed": 10
+      "unattributed": 11
     },
     "unallocated": {
       "hack.leoasaservice.com": 2,
